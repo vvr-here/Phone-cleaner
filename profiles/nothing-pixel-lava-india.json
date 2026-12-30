@@ -1,0 +1,57 @@
+{
+  "id": "nothing-pixel-lava-india",
+  "name": "Nothing / CMF / Google Pixel / Lava / Micromax / HMD (India)",
+  "brand_family": "nothing",
+  "brands": ["nothing", "cmf", "google", "pixel", "lava", "micromax", "karbonn", "nokia", "hmd"],
+  "skins": ["Nothing OS", "Pixel UI", "Stock Android"],
+  "region": "IN",
+  "description": "Lightweight cleanup for clean near-stock Android brands in India (Nothing, CMF, Pixel, Lava, Micromax, Nokia/HMD). These ship very little OEM bloat; most cleanup focuses on common Meta/partner stubs and storage.",
+  "packages": [
+    {
+      "id": "com.nothing.wallpaper.ai",
+      "label": "Nothing AI Wallpaper Helper",
+      "tier": "recommended",
+      "category": "media",
+      "description": "Optional AI wallpaper generation add-on.",
+      "impact": "Standard wallpapers work normally.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.google.android.apps.tips",
+      "label": "Pixel Tips",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Introductory feature tips app on Pixel phones.",
+      "impact": "No impact on Pixel functionality.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.google.android.apps.pixel.support",
+      "label": "Pixel Support Stub",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Optional support tips shortcut.",
+      "impact": "Support remains available via Settings or browser.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.aura.oobe.nokia",
+      "label": "AppCloud / ironSource (Nokia/HMD)",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Preinstalled promo app suggestion installer on budget Nokia/HMD phones.",
+      "impact": "Stops unsolicited app install prompts.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.hmdglobal.app.activation",
+      "label": "HMD Promotional Activation Stub",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Preinstall activation and marketing stub.",
+      "impact": "No impact on calls, updates, or camera.",
+      "preferred_action": "uninstall"
+    }
+  ]
+}

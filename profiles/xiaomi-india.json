@@ -1,0 +1,272 @@
+{
+  "id": "xiaomi-india",
+  "name": "Xiaomi / Redmi / POCO (India)",
+  "brand_family": "xiaomi",
+  "brands": ["xiaomi", "redmi", "poco"],
+  "skins": ["MIUI", "HyperOS"],
+  "region": "IN",
+  "description": "Removes MIUI/HyperOS system ads, telemetry daemons, Glance lockscreen promos, GetApps spam, and duplicate OEM apps common on Indian Xiaomi, Redmi, and POCO phones.",
+  "packages": [
+    {
+      "id": "com.miui.msa.global",
+      "label": "MSA (MIUI System Ads)",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Primary system-wide advertising engine in MIUI and HyperOS.",
+      "impact": "Stops many system banner and recommendation ads with no loss of core features.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.miui.analytics",
+      "label": "MIUI Analytics",
+      "tier": "safe",
+      "category": "telemetry",
+      "description": "Background usage analytics and telemetry uploader.",
+      "impact": "Reduces background telemetry; no user-facing impact.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.xiaomi.daemon",
+      "label": "Xiaomi Daemon",
+      "tier": "safe",
+      "category": "telemetry",
+      "description": "System statistics and diagnostics collector.",
+      "impact": "Stops background telemetry collection.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.miui.daemon",
+      "label": "MIUI System Daemon",
+      "tier": "safe",
+      "category": "telemetry",
+      "description": "MIUI/HyperOS background usage statistics daemon.",
+      "impact": "No impact on daily usage.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.xiaomi.mipicks",
+      "label": "GetApps (Xiaomi App Store)",
+      "tier": "safe",
+      "category": "app_store",
+      "description": "Preinstalled Xiaomi app store known for frequent promotional notifications in India.",
+      "impact": "Use Google Play Store for app updates.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.miui.android.fashiongallery",
+      "label": "Wallpaper Carousel (Glance)",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Lock-screen ad and news carousel.",
+      "impact": "Lock screen uses your chosen static wallpaper cleanly.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.glance.internet",
+      "label": "Glance for Lock Screen",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Glance sponsored lock-screen content feed.",
+      "impact": "Removes sponsored cards and auto-downloading wallpaper promos.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.mi.globalbrowser",
+      "label": "Mi Browser",
+      "tier": "safe",
+      "category": "browser",
+      "description": "Preinstalled Xiaomi browser with heavy news feeds and push alerts.",
+      "impact": "Use Chrome, Firefox, or Brave instead.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.miui.videoplayer",
+      "label": "Mi Video",
+      "tier": "safe",
+      "category": "media",
+      "description": "Ad-supported video player that sends frequent online clip notifications.",
+      "impact": "Use Gallery, VLC, or Google Photos to play videos.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.miui.player",
+      "label": "Mi Music",
+      "tier": "safe",
+      "category": "media",
+      "description": "Default Xiaomi music player with streaming promos and ads.",
+      "impact": "Use Spotify, YouTube Music, or any local music player.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.xiaomi.glgm",
+      "label": "Xiaomi Games",
+      "tier": "safe",
+      "category": "games",
+      "description": "Game portal and promotional game downloader.",
+      "impact": "Removes game ads and spam notifications.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.xiaomi.discover",
+      "label": "System Apps Updater Promo Stub",
+      "tier": "recommended",
+      "category": "app_store",
+      "description": "OEM system app updater notification agent.",
+      "impact": "Disable/remove only if you prefer updating apps manually or via Play Store; keep if you rely on Xiaomi system app updates.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.mi.globalminusscreen",
+      "label": "App Vault",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "Left-swipe widget shelf displaying shopping promos and mini-game cards.",
+      "impact": "Disables the -1 App Vault screen; Google Discover remains available on supported launchers.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.miui.yellowpage",
+      "label": "Yellow Pages",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "Business directory integration inside legacy MIUI dialer.",
+      "impact": "No impact if you use Google Phone dialer.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.xiaomi.midrop",
+      "label": "ShareMe (Mi Drop)",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Preinstalled file sharing app (reinstallable from Play Store).",
+      "impact": "Use Quick Share instead.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.miui.cleanmaster",
+      "label": "MIUI Cleaner (Legacy)",
+      "tier": "recommended",
+      "category": "ads",
+      "description": "Built-in cleaner module that displays ads after scanning.",
+      "impact": "Avoids post-scan ads; Security Center remains untouched.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.miui.bugreport",
+      "label": "Mi Feedback / Bug Report",
+      "tier": "recommended",
+      "category": "telemetry",
+      "description": "Diagnostic log submission and feedback tool.",
+      "impact": "Safe to remove unless you submit beta bug reports.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.miui.miservice",
+      "label": "Services & Feedback",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Support feedback portal bundled with promotional banners.",
+      "impact": "Xiaomi India support stays accessible via browser.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.xiaomi.payment",
+      "label": "Mi Coin / Payment",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "Xiaomi internal payment plugin not used by Indian UPI apps.",
+      "impact": "No effect on GPay, PhonePe, Paytm, or BHIM.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.mi.android.globalFileexplorer",
+      "label": "Mi File Manager",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Default Xiaomi file manager (shows ads in several regions).",
+      "impact": "Ensure Files by Google or another file manager is installed first.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.miui.compass",
+      "label": "Mi Compass",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Standalone compass app.",
+      "impact": "Removes compass shortcut only.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.xiaomi.scanner",
+      "label": "Mi Scanner",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "QR/document scanner duplicated by Google Lens and the Camera app.",
+      "impact": "Use Google Lens or Camera QR scanner.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.miui.hybrid",
+      "label": "Quick Apps",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Instant-app engine used for ad popups and background data tracking.",
+      "impact": "Stops Quick Apps promo links cleanly.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.miui.hybrid.accessory",
+      "label": "Quick Apps Accessory",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Helper service for Quick Apps promos.",
+      "impact": "No loss of normal Play Store apps.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.xiaomi.joyose",
+      "label": "Joyose",
+      "tier": "advanced",
+      "category": "system_extra",
+      "description": "Game optimization, thermal throttling, and SMS cloud sync service.",
+      "impact": "Removing/disabling may alter gaming FPS or thermal behavior on some HyperOS devices.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.miui.cloudbackup",
+      "label": "Xiaomi Cloud Backup",
+      "tier": "advanced",
+      "category": "cloud",
+      "description": "Automatic backup to Xiaomi Cloud servers.",
+      "impact": "Stops Xiaomi Cloud backups; Google Backup continues working normally.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.miui.micloudsync",
+      "label": "Xiaomi Cloud Sync",
+      "tier": "advanced",
+      "category": "cloud",
+      "description": "Syncs contacts, notes, and gallery with Xiaomi Cloud.",
+      "impact": "Only disable if you rely strictly on Google Photos and Google Contacts.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.xiaomi.simactivate.service",
+      "label": "Xiaomi SIM Activate Service",
+      "tier": "advanced",
+      "category": "telemetry",
+      "description": "Sends silent activation SMS for Xiaomi Cloud Find Device / Mi Message.",
+      "impact": "Disabling may break Xiaomi Find Device and Mi Message sync; Indian mobile SIMs still work normally.",
+      "preferred_action": "disable"
+    }
+  ]
+}

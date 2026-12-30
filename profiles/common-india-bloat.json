@@ -1,0 +1,167 @@
+{
+  "id": "common-india-bloat",
+  "name": "Common Meta, Partner & Optional Google Bloat (India)",
+  "brand_family": "common",
+  "brands": ["all"],
+  "skins": ["Android"],
+  "region": "GLOBAL",
+  "description": "Cross-brand background installers (Meta/Facebook stubs), Amazon/Netflix/Microsoft preinstall stubs, and optional Google media apps common on Indian Android phones.",
+  "packages": [
+    {
+      "id": "com.facebook.appmanager",
+      "label": "Meta App Manager",
+      "tier": "safe",
+      "category": "social",
+      "description": "Background updater for Facebook/Instagram preinstalled stubs that bypasses Play Store.",
+      "impact": "Play Store continues updating Facebook, Instagram, and WhatsApp normally.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.facebook.services",
+      "label": "Meta Services",
+      "tier": "safe",
+      "category": "telemetry",
+      "description": "Background Meta tracking/sync daemon bundled even if you never use Facebook.",
+      "impact": "No impact on WhatsApp chats or calls.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.facebook.system",
+      "label": "Meta App Installer",
+      "tier": "safe",
+      "category": "social",
+      "description": "Silent preinstall installer for Meta apps.",
+      "impact": "Play Store handles normal Meta app installs.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.netflix.partner.activation",
+      "label": "Netflix Partner Activation",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Preinstall activation stub for Netflix promotions.",
+      "impact": "Netflix app installed from Play Store continues to work normally.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.amazon.appmanager",
+      "label": "Amazon App Manager",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Silent background updater stub for preinstalled Amazon shopping app.",
+      "impact": "Amazon Shopping from Play Store works normally.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.microsoft.appmanager",
+      "label": "Link to Windows (Phone Link)",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Preinstalled Microsoft Phone Link bridge app on several Samsung/OnePlus/Realme models.",
+      "impact": "Skip if you connect your phone to Windows PC using Phone Link.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.linkedin.android",
+      "label": "LinkedIn (Preinstalled Stub)",
+      "tier": "recommended",
+      "category": "social",
+      "description": "Frequently preinstalled as a partner app on Indian Samsung/OnePlus/Realme phones.",
+      "impact": "Skip if you use LinkedIn; reinstallable from Play Store.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.opera.preinstall",
+      "label": "Opera Browser Preinstall Stub",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Preinstall activation stub for Opera partner promotions on budget Indian phones.",
+      "impact": "No impact on Chrome, Firefox, Brave, or a separately installed Opera browser.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.wps.moffice_eng",
+      "label": "WPS Office (Preinstalled Partner App)",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Ad-supported office viewer often preinstalled on Indian Xiaomi, Realme, and Transsion devices.",
+      "impact": "Skip if you actively edit documents in WPS Office; Google Docs/Sheets/PDF viewer can replace it.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.booking",
+      "label": "Booking.com (Preinstalled Partner App)",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "Partner travel app preinstalled on several Indian Samsung, OnePlus, and Realme models.",
+      "impact": "Skip if you use Booking.com; reinstallable anytime from Play Store.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.google.android.apps.podcasts",
+      "label": "Google Podcasts (Deprecated)",
+      "tier": "safe",
+      "category": "media",
+      "description": "Legacy deprecated podcasts stub.",
+      "impact": "Safe to remove; podcasts moved to YouTube Music.",
+      "preferred_action": "uninstall",
+      "max_sdk": 34
+    },
+    {
+      "id": "com.google.android.videos",
+      "label": "Google TV (Play Movies)",
+      "tier": "recommended",
+      "category": "media",
+      "description": "Preinstalled movie rental & TV guide app.",
+      "impact": "Reinstallable anytime from Play Store.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.google.android.apps.magazines",
+      "label": "Google News",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "Preinstalled news aggregator app.",
+      "impact": "Reinstallable anytime from Play Store.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.google.android.apps.subscriptions.red",
+      "label": "Google One",
+      "tier": "recommended",
+      "category": "cloud",
+      "description": "Subscription management app for Google Drive storage.",
+      "impact": "Keep if you pay for Google One storage plans.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.google.android.feedback",
+      "label": "Market Feedback Agent",
+      "tier": "recommended",
+      "category": "telemetry",
+      "description": "Sends app crash feedback dialogs to Google.",
+      "impact": "No impact on Play Store or app updates.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.google.android.marvin.talkback",
+      "label": "Android Accessibility Suite (TalkBack)",
+      "tier": "advanced",
+      "category": "system_extra",
+      "description": "Screen reader and accessibility tools.",
+      "impact": "DO NOT remove if anyone using this phone needs screen reading or accessibility features.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.google.android.apps.wellbeing",
+      "label": "Digital Wellbeing",
+      "tier": "advanced",
+      "category": "system_extra",
+      "description": "Screen-time tracking and bedtime focus mode.",
+      "impact": "Removes screen-time dashboard from Settings.",
+      "preferred_action": "disable"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary AI plan files, audit reports & user backups (never commit device data!)
+backups/
+reports/
+*.audit.md
+*.snapshot.json
+backup_packages_*.txt
+restore_*.bat
+restore_*.sh
+scratch_plan*.json
+plan.json
+
+# Optional local platform-tools download
+tools/platform-tools/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

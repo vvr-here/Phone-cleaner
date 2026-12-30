@@ -1,0 +1,141 @@
+{
+  "id": "vivo-iqoo-india",
+  "name": "Vivo / iQOO (India)",
+  "brand_family": "vivo",
+  "brands": ["vivo", "iqoo"],
+  "skins": ["FuntouchOS", "OriginOS"],
+  "region": "IN",
+  "description": "Cleans V-Appstore spam, Hot Apps/Hot Games suggestions, Vivo Browser alerts, Lock Screen Poster promos, and optional duplicate apps on Indian Vivo and iQOO smartphones.",
+  "packages": [
+    {
+      "id": "com.vivo.appstore",
+      "label": "V-Appstore",
+      "tier": "safe",
+      "category": "app_store",
+      "description": "Preinstalled Vivo/iQOO app store sending frequent promotional notifications in India.",
+      "impact": "Use Google Play Store for app installs and updates.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.vivo.browser",
+      "label": "Vivo Browser",
+      "tier": "safe",
+      "category": "browser",
+      "description": "Preinstalled browser with heavy news feeds and sponsored alerts.",
+      "impact": "Use Chrome, Firefox, or Brave instead.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.vivo.website",
+      "label": "Vivo.com Promo App",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Shortcut app linking to Vivo online store promotions.",
+      "impact": "Access vivo.com in any browser if needed.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.vivo.game",
+      "label": "Game Center",
+      "tier": "safe",
+      "category": "games",
+      "description": "Promotional game discovery portal.",
+      "impact": "Installed games continue to work normally.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.vivo.magazine",
+      "label": "Lock Screen Poster",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Lock screen rotating wallpaper and promo card service.",
+      "impact": "Lock screen uses your chosen static wallpaper cleanly.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.vivo.Tips",
+      "label": "Vivo Tips",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Feature tutorial and promotion cards.",
+      "impact": "No impact on phone functionality.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.vivo.feedback",
+      "label": "Vivo Feedback",
+      "tier": "safe",
+      "category": "telemetry",
+      "description": "User feedback and log submission utility.",
+      "impact": "No impact on normal phone operation.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.bbk.theme",
+      "label": "iTheme Store",
+      "tier": "recommended",
+      "category": "app_store",
+      "description": "Vivo theme, font, and wallpaper store with frequent promos.",
+      "impact": "Disable if you still want to switch themes later; current wallpaper stays.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.vivo.hiboard",
+      "label": "Jovi Home / Smart Feed",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "Left-swipe card screen displaying news, weather, and promo widgets.",
+      "impact": "Cleans up home-screen left swipe.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.vivo.easyshare",
+      "label": "EasyShare",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Vivo file transfer app (replaceable by Quick Share).",
+      "impact": "Can be reinstalled from Play Store when migrating phones.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.vivo.email",
+      "label": "Vivo Email",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Duplicate email client alongside Gmail.",
+      "impact": "Gmail continues working normally.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.vivo.videoeditor",
+      "label": "Vivo Video Editor",
+      "tier": "recommended",
+      "category": "media",
+      "description": "Preinstalled basic clip editor.",
+      "impact": "Google Photos / CapCut / VN work normally.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.vivo.daemonService",
+      "label": "Vivo Analytics Daemon",
+      "tier": "advanced",
+      "category": "telemetry",
+      "description": "Background telemetry and system stats service.",
+      "impact": "Use disable rather than uninstall on newer FuntouchOS builds.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.bbk.cloud",
+      "label": "Vivo Cloud",
+      "tier": "advanced",
+      "category": "cloud",
+      "description": "Vivo cloud backup and contact sync service.",
+      "impact": "Disable only if you rely on Google Backup.",
+      "preferred_action": "disable"
+    }
+  ]
+}

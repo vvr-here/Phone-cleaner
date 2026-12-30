@@ -1,0 +1,268 @@
+{
+  "id": "realme-oppo-oneplus-india",
+  "name": "Realme / OPPO / OnePlus (India)",
+  "brand_family": "bbk_oplus",
+  "brands": ["realme", "oppo", "oneplus"],
+  "skins": ["Realme UI", "ColorOS", "OxygenOS"],
+  "region": "IN",
+  "description": "Cleans Hot Apps/Hot Games, HeyTap/App Market promos, Glance lockscreen feeds, FinShell Pay, recommendation engines, and duplicate browsers across Indian Realme, OPPO, and OnePlus phones.",
+  "packages": [
+    {
+      "id": "com.heytap.market",
+      "label": "App Market (HeyTap)",
+      "tier": "safe",
+      "category": "app_store",
+      "description": "Preinstalled OEM app store notorious for frequent promo notifications in India.",
+      "impact": "Use Google Play Store for app installs and updates.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.oppo.market",
+      "label": "OPPO App Market (Legacy)",
+      "tier": "safe",
+      "category": "app_store",
+      "description": "Legacy OEM app store pushing ad notifications.",
+      "impact": "No impact when using Google Play Store.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.heytap.browser",
+      "label": "Internet / HeyTap Browser",
+      "tier": "safe",
+      "category": "browser",
+      "description": "Preinstalled browser with trending news alerts and sponsored shortcuts.",
+      "impact": "Use Chrome, Firefox, or Brave instead.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.coloros.browser",
+      "label": "ColorOS Browser",
+      "tier": "safe",
+      "category": "browser",
+      "description": "Ad-heavy ColorOS/Realme UI web browser.",
+      "impact": "Use Chrome, Firefox, or Brave instead.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.heytap.pictorial",
+      "label": "Lock Screen Magazine / Glance",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Auto-updating lockscreen wallpaper feed with sponsored articles and ads.",
+      "impact": "Keeps your chosen static wallpaper clean.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.glance.internet",
+      "label": "Glance Lock Screen Feed",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Sponsored Glance lock-screen news and shopping feed.",
+      "impact": "Removes Glance lock-screen stories and promos.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.nearme.gamecenter",
+      "label": "Game Center",
+      "tier": "safe",
+      "category": "games",
+      "description": "Promotional game store and Hot Games hub.",
+      "impact": "Installed games continue to work normally.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.heytap.music",
+      "label": "HeyTap Music",
+      "tier": "safe",
+      "category": "media",
+      "description": "Default OEM music player with promotional content.",
+      "impact": "Use Spotify, YouTube Music, or any local music player.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.coloros.video",
+      "label": "ColorOS Video",
+      "tier": "safe",
+      "category": "media",
+      "description": "Default video player displaying online clip promotions.",
+      "impact": "Use Gallery, VLC, or Google Photos.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.opos.cs",
+      "label": "Hot Apps / Hot Games Service",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Powers Hot Apps and Hot Games promo folders and home-screen suggestions.",
+      "impact": "Stops automatic promo folder recommendations.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.realme.movieshot",
+      "label": "Realme Movie Shot Promo",
+      "tier": "safe",
+      "category": "media",
+      "description": "Preinstalled promotional video plugin.",
+      "impact": "No effect on standard camera recording.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.finshell.fin",
+      "label": "FinShell Pay",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Preinstalled loan/finance promo app on Indian Realme and OPPO devices.",
+      "impact": "Skip only if you actively use FinShell; does not affect UPI apps.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.nearme.statistics.rom",
+      "label": "User Experience Program",
+      "tier": "safe",
+      "category": "telemetry",
+      "description": "Background telemetry and usage statistics uploader.",
+      "impact": "Stops sending diagnostic usage data.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.oplus.statistics.rom",
+      "label": "OPlus Telemetry Service",
+      "tier": "safe",
+      "category": "telemetry",
+      "description": "Usage analytics collector on newer ColorOS/Realme UI/OxygenOS builds.",
+      "impact": "Stops background analytics uploads.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.taboola.scoop",
+      "label": "Taboola News Feed",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Sponsored news and content feed bundled on newer Realme UI / ColorOS builds in India.",
+      "impact": "Removes sponsored feed cards without affecting core OS.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.oplus.commercial",
+      "label": "OPlus Commercial Helper",
+      "tier": "safe",
+      "category": "ads",
+      "description": "OEM commercial/promotional helper package on ColorOS 15/16 devices.",
+      "impact": "Stops promotional service hooks.",
+      "preferred_action": "disable",
+      "min_sdk": 34
+    },
+    {
+      "id": "com.heytap.mcs",
+      "label": "HeyTap Push / Marketing Service",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "HeyTap cloud push notification service used for OEM app/store alerts.",
+      "impact": "Reduces OEM push spam; skip if you rely on HeyTap Cloud push sync.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.oppo.quicksearchbox",
+      "label": "Global Search (Quick Search Box)",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "Home-screen pull-down search bar that can display hot searches and app promos.",
+      "impact": "Skip if you use the swipe-down global search bar.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.redteamobile.roaming",
+      "label": "ORoaming / Redtea Roaming",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "Preinstalled virtual international roaming promo app.",
+      "impact": "Skip only if you purchase ORoaming travel data plans; does not affect Indian SIMs.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.oplus.games",
+      "label": "Games (OPlus, ColorOS 15/16)",
+      "tier": "recommended",
+      "category": "games",
+      "description": "Renamed Game Space / gaming hub on newer ColorOS / Realme UI builds.",
+      "impact": "Installed games still launch from the drawer; skip if you use Game Toolkit.",
+      "preferred_action": "disable",
+      "min_sdk": 34
+    },
+    {
+      "id": "com.oplus.themestore",
+      "label": "Theme Store (OPlus, ColorOS 15/16)",
+      "tier": "recommended",
+      "category": "app_store",
+      "description": "Renamed Theme Store for themes, fonts, and wallpapers on newer ColorOS / Realme UI builds.",
+      "impact": "Current theme and wallpaper stay active; disable if you like switching themes later.",
+      "preferred_action": "disable",
+      "min_sdk": 34
+    },
+    {
+      "id": "com.coloros.gamespace",
+      "label": "Game Space",
+      "tier": "recommended",
+      "category": "games",
+      "description": "Gaming hub and overlay (some versions display game store promos).",
+      "impact": "Games still launch from the drawer; skip if you use Game Toolkit.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.heytap.themestore",
+      "label": "Theme Store",
+      "tier": "recommended",
+      "category": "app_store",
+      "description": "Store for themes, fonts, and wallpapers with frequent push notifications.",
+      "impact": "Current theme and wallpaper stay active; disable if you like switching themes later.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.coloros.assistantscreen",
+      "label": "Smart Assistant / Shelf",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "Left-swipe feed with quick promos and news cards.",
+      "impact": "Cleans up home screen left swipe.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.coloros.childrenspace",
+      "label": "Kid Space",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Kids mode profile utility.",
+      "impact": "Safe to remove if you don't use Kid Space.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.oneplus.brickmode",
+      "label": "Zen Space / Zen Mode",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Optional screen-free focus timer on OnePlus/Realme phones.",
+      "impact": "Skip if you use Zen Mode.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.heytap.cloud",
+      "label": "HeyTap Cloud",
+      "tier": "advanced",
+      "category": "cloud",
+      "description": "OPPO/Realme/OnePlus cloud storage and sync service.",
+      "impact": "Disable only if you rely on Google Backup and Google Photos.",
+      "preferred_action": "disable"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "transsion-india",
+  "name": "Tecno / Infinix / itel (India)",
+  "brand_family": "transsion",
+  "brands": ["tecno", "infinix", "itel", "transsion"],
+  "skins": ["HiOS", "XOS", "itel OS"],
+  "region": "IN",
+  "description": "Removes heavy preinstalled promotional apps, Palm Store spam, AHA Games, Phoenix Browser, and ad-supported utilities found on Indian Tecno, Infinix, and itel smartphones.",
+  "packages": [
+    {
+      "id": "com.transsion.palmplay",
+      "label": "Palm Store",
+      "tier": "safe",
+      "category": "app_store",
+      "description": "Transsion app store notorious for frequent promotional notifications in India.",
+      "impact": "Use Google Play Store for app updates.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.transsion.ahagames",
+      "label": "AHA Games",
+      "tier": "safe",
+      "category": "games",
+      "description": "Preinstalled instant-game portal with persistent notifications.",
+      "impact": "Play Store games are unaffected.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.transsion.phoenix",
+      "label": "Phoenix Browser",
+      "tier": "safe",
+      "category": "browser",
+      "description": "Ad-heavy preinstalled browser known for aggressive notifications.",
+      "impact": "Use Chrome, Firefox, or Brave instead.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.transsion.visha",
+      "label": "Visha Player",
+      "tier": "safe",
+      "category": "media",
+      "description": "Ad-supported video player.",
+      "impact": "Use VLC or Google Photos instead.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.transsion.boomplay",
+      "label": "Boomplay Music",
+      "tier": "safe",
+      "category": "media",
+      "description": "Preinstalled streaming music app with promotional alerts.",
+      "impact": "Use Spotify, YouTube Music, or any local music player.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.transsion.hilauncher.upgrade",
+      "label": "HiOS Launcher Promo Updater",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Background promo/skin feed helper.",
+      "impact": "Main launcher continues working normally.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.transsion.magazineservice.hios",
+      "label": "HiOS Lock Screen Magazine",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Sponsored lock-screen wallpaper carousel.",
+      "impact": "Lock screen uses your chosen static wallpaper cleanly.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.transsion.magazineservice.xos",
+      "label": "XOS Lock Screen Magazine",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Sponsored lock-screen wallpaper carousel on Infinix phones.",
+      "impact": "Lock screen uses your chosen static wallpaper cleanly.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.transsion.carlcare",
+      "label": "Carlcare",
+      "tier": "recommended",
+      "category": "promo",
+      "description": "Service center locator app (reinstallable from Play Store if warranty visit needed).",
+      "impact": "Removes promo alerts.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.transsion.plat.appupdate",
+      "label": "Transsion App Update Helper",
+      "tier": "recommended",
+      "category": "app_store",
+      "description": "Side-channel app promo updater.",
+      "impact": "Google Play Store continues updating normal apps.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.transsion.smartpanel",
+      "label": "Smart Panel",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Side edge shortcut drawer.",
+      "impact": "Skip if you use the side edge shortcut bar.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.transsion.folax",
+      "label": "Folax Assistant",
+      "tier": "recommended",
+      "category": "ai_assistant",
+      "description": "OEM voice assistant duplicated by Google Assistant/Gemini.",
+      "impact": "No effect on Google Assistant.",
+      "preferred_action": "disable"
+    }
+  ]
+}

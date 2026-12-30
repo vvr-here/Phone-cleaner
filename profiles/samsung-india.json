@@ -1,0 +1,212 @@
+{
+  "id": "samsung-india",
+  "name": "Samsung Galaxy (India)",
+  "brand_family": "samsung",
+  "brands": ["samsung"],
+  "skins": ["One UI"],
+  "region": "IN",
+  "description": "Cleans Samsung One UI promotional apps, AppCloud/ironSource installers, AR Zone extras, Bixby components, and duplicate preinstalled services commonly shipped on Indian Galaxy M/F/A/S/Z models.",
+  "packages": [
+    {
+      "id": "com.aura.oobe.samsung.gl",
+      "label": "AppCloud / ironSource Installer",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Third-party app recommendation engine bundled on budget Galaxy M/F/A phones in India.",
+      "impact": "Stops unsolicited 'suggested apps' install prompts after updates.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.dti.samsung",
+      "label": "AppCloud Recommendation Agent",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Carrier/OEM promotional app suggestion service.",
+      "impact": "Prevents automatic game and promo app install prompts.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.samsung.android.app.spage",
+      "label": "Samsung Free",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Left-swipe news, podcasts, and instant-games feed.",
+      "impact": "Disables Samsung Free feed page cleanly.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.app.tips",
+      "label": "Samsung Tips",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Promotional tips and tutorial popups.",
+      "impact": "Removes Tips app and banner notifications.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.game.gamehome",
+      "label": "Gaming Hub (Game Launcher)",
+      "tier": "safe",
+      "category": "games",
+      "description": "Game portal with instant-play game promos and ad banners.",
+      "impact": "Installed games still appear directly in your app drawer.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.aremoji",
+      "label": "AR Emoji",
+      "tier": "safe",
+      "category": "media",
+      "description": "Cartoon AR avatar maker rarely used after setup.",
+      "impact": "No impact on normal camera photos or video.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.arzone",
+      "label": "AR Zone",
+      "tier": "safe",
+      "category": "media",
+      "description": "AR stickers, doodles, and avatar hub.",
+      "impact": "Camera remains fully functional.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.stickercenter",
+      "label": "Samsung Sticker Center",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Sticker download store for Samsung Keyboard and Gallery.",
+      "impact": "Standard emojis continue to work.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.app.watchmanagerstub",
+      "label": "Galaxy Wearable Stub",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Placeholder installer for Samsung watches and earbuds.",
+      "impact": "Safe to remove if you don't own a Galaxy Watch or Buds.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.kidsinstaller",
+      "label": "Samsung Kids Installer",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Stub installer for Samsung Kids mode.",
+      "impact": "Reinstallable from Galaxy Store anytime.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.sree",
+      "label": "Samsung Global Goals",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Ad-funded charity lockscreen widget app.",
+      "impact": "Removes Global Goals promos.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.mygalaxy",
+      "label": "My Galaxy (India Promo App)",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Samsung India offers, coupons, and lifestyle promo portal.",
+      "impact": "Removes promotional notifications; warranty support remains online.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.samsung.android.bixby.agent",
+      "label": "Bixby Voice",
+      "tier": "recommended",
+      "category": "ai_assistant",
+      "description": "Samsung's voice assistant (duplicated by Google Assistant / Gemini).",
+      "impact": "Side button can still be remapped to power menu or another app.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.bixby.wakeup",
+      "label": "Bixby Voice Wakeup",
+      "tier": "recommended",
+      "category": "ai_assistant",
+      "description": "Always-listening wake word service for Bixby.",
+      "impact": "Saves slight background RAM/battery if you don't use Bixby.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.visionintelligence",
+      "label": "Bixby Vision",
+      "tier": "recommended",
+      "category": "ai_assistant",
+      "description": "Visual search module duplicated by Google Lens.",
+      "impact": "Camera works normally.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.game.gametools",
+      "label": "Game Booster / Tools",
+      "tier": "recommended",
+      "category": "games",
+      "description": "Floating game overlay toolbar.",
+      "impact": "Skip removing if you use Samsung in-game screen recording or touch lock.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.samsung.android.app.sbrowser",
+      "label": "Samsung Internet",
+      "tier": "recommended",
+      "category": "browser",
+      "description": "Preinstalled Samsung web browser.",
+      "impact": "Use Chrome, Firefox, or Brave instead.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.oneconnect",
+      "label": "SmartThings",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Smart-home controller for Samsung TVs and appliances.",
+      "impact": "Skip removing if you control Samsung AC/TV/smart devices.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.app.reminder",
+      "label": "Samsung Reminder",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Preinstalled reminders app duplicated by Google Tasks/Keep.",
+      "impact": "No impact on Clock alarms.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.samsung.android.themestore",
+      "label": "Galaxy Themes Store",
+      "tier": "advanced",
+      "category": "app_store",
+      "description": "Store for paid and free One UI themes and icon packs.",
+      "impact": "Stops applying new One UI themes; current wallpaper stays intact.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.samsung.android.scloud",
+      "label": "Samsung Cloud",
+      "tier": "advanced",
+      "category": "cloud",
+      "description": "Cloud sync for Samsung Notes, contacts, and device settings.",
+      "impact": "Disable only if you rely strictly on Google Backup.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.samsung.android.voc",
+      "label": "Samsung Members",
+      "tier": "advanced",
+      "category": "utility",
+      "description": "Diagnostics, community forum, and beta update portal.",
+      "impact": "Disable only if you never use Samsung hardware diagnostics or beta builds.",
+      "preferred_action": "disable"
+    }
+  ]
+}

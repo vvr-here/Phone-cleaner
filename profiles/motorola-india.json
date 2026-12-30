@@ -1,0 +1,95 @@
+{
+  "id": "motorola-india",
+  "name": "Motorola (India)",
+  "brand_family": "motorola",
+  "brands": ["motorola", "moto"],
+  "skins": ["MyUX", "Hello UI"],
+  "region": "IN",
+  "description": "Targets Moto App Recommendations, Glance/Taboola Live Lock Screen promos, marketing notifications, retail demos, and telemetry on Indian Motorola G/E/Edge/Razr phones.",
+  "packages": [
+    {
+      "id": "com.motorola.motocare",
+      "label": "Moto Care Telemetry",
+      "tier": "safe",
+      "category": "telemetry",
+      "description": "Background diagnostics and analytics reporting service.",
+      "impact": "No loss of core Moto gestures (chop flashlight / twist camera).",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.motorola.brapps",
+      "label": "Moto App Recommendations",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Promotional app suggestion engine on budget Moto G/E series in India.",
+      "impact": "Stops sponsored app download prompts.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.motorola.ccc.notification",
+      "label": "Motorola Notifications",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Marketing push notifications for Motorola accessories and offers.",
+      "impact": "Stops promo notifications; OS update notices remain unaffected.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.motorola.demo",
+      "label": "Moto Retail Demo Mode",
+      "tier": "safe",
+      "category": "promo",
+      "description": "In-store retail demonstration package.",
+      "impact": "Completely unused on personal phones.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.taboola.mip",
+      "label": "Taboola / Live Lock Screen News",
+      "tier": "safe",
+      "category": "ads",
+      "description": "Sponsored lock-screen news cards introduced on newer budget Moto models in India.",
+      "impact": "Removes sponsored lock-screen stories cleanly.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.glance.lockscreenM",
+      "label": "Glance for Motorola",
+      "tier": "safe",
+      "category": "promo",
+      "description": "Sponsored Glance lock-screen carousel on Indian Motorola devices.",
+      "impact": "Keeps your chosen static wallpaper clean.",
+      "preferred_action": "uninstall",
+      "india_specific": true
+    },
+    {
+      "id": "com.motorola.genie",
+      "label": "Device Help",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Moto help portal with promotional tips.",
+      "impact": "Support remains accessible via browser.",
+      "preferred_action": "uninstall"
+    },
+    {
+      "id": "com.motorola.gamemode",
+      "label": "Moto Gametime",
+      "tier": "recommended",
+      "category": "games",
+      "description": "Game sidebar overlay.",
+      "impact": "Skip if you use in-game screenshot/FPS overlay.",
+      "preferred_action": "disable"
+    },
+    {
+      "id": "com.motorola.spaces",
+      "label": "Family Space",
+      "tier": "recommended",
+      "category": "utility",
+      "description": "Optional kids/guest space utility.",
+      "impact": "Safe to remove if unused.",
+      "preferred_action": "uninstall"
+    }
+  ]
+}

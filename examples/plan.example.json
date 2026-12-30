@@ -1,0 +1,23 @@
+{
+  "serial": "REPLACE_WITH_DEVICE_SERIAL",
+  "user_approved": false,
+  "keep_packages": [
+    "com.linkedin.android"
+  ],
+  "debloat": [
+    {
+      "id": "com.miui.msa.global",
+      "action": "uninstall"
+    },
+    {
+      "id": "com.miui.analytics",
+      "action": "disable"
+    }
+  ],
+  "storage_paths": [
+    "/sdcard/Download/old-installer.apk"
+  ],
+  "trim_cache": false,
+  "private_dns_preset": "adguard",
+  "revoke_permissions": []
+}
